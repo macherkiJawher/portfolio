@@ -117,6 +117,9 @@ export const experiences: Experience[] = [
       videos: [
         { src: '/experience/imotion-academy-demo.mp4', caption: 'Démonstration de la plateforme i-Motion Academy.' },
       ],
+      links: [
+        { label: 'Dépôt GitHub — i-Motion Academy', url: 'https://github.com/macherkiJawher/i-motion_academy' },
+      ],
     },
   },
   {
@@ -205,6 +208,9 @@ export const experiences: Experience[] = [
         { src: '/experience/taksit-admin-users.png', caption: 'Gestion des utilisateurs — identités masquées.' },
         { src: '/experience/taksit-admin-credits.png', caption: 'Gestion administrative des crédits — identités masquées.' },
         { src: '/experience/taksit-admin-analytics.png', caption: 'Graphiques et indicateurs de l’espace administrateur.' },
+      ],
+      links: [
+        { label: 'Dépôt GitHub — Taksit', url: 'https://github.com/macherkiJawher/Taksit' },
       ],
     },
   },
@@ -333,14 +339,14 @@ export const projects: Project[] = [
     description: 'Plateforme de gestion de restaurants construite autour de services distribués.',
     details: ['Gestion des utilisateurs, plats, commandes et livraisons.', 'Suivi des livraisons en temps réel.', 'Architecture microservices avec communication événementielle.'],
     stack: ['Node.js', 'Spring Boot', 'React', 'NestJS', 'MySQL', 'MongoDB', 'Keycloak', 'RabbitMQ', 'OpenFeign', 'Docker'],
-    github: 'https://github.com/macherkiJawher', accent: 'from-cyan-400/25 to-blue-500/10',
+    github: 'https://github.com/Mehdi-Safraoui/restaurant-microservices', accent: 'from-cyan-400/25 to-blue-500/10',
   },
   {
     name: 'Agri+', year: '2025', category: 'Web & Desktop',
     description: 'Plateforme collaborative dédiée à la gestion des activités agricoles.',
     details: ['Gestion des stocks, des ventes, des commandes et des machines.', 'Forum intelligent avec chatbot, modération et réponses automatiques.', 'Expérience complémentaire web et desktop.'],
     stack: ['Symfony', 'JavaFX'],
-    github: 'https://github.com/macherkiJawher', accent: 'from-emerald-400/25 to-violet-500/10',
+    github: 'https://github.com/macherkiJawher/DevHarvest', accent: 'from-emerald-400/25 to-violet-500/10',
   },
 ];
 
