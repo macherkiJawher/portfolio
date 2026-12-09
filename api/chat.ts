@@ -1,4 +1,4 @@
-import { education, experiences, languages, profile, projects, skills } from '../src/data/portfolio';
+import { education, experiences, languages, profile, projects, skills } from '../src/data/portfolio.js';
 
 declare const process: {
   env: {
