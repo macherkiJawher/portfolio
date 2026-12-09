@@ -9,6 +9,7 @@ import Footer from './components/Footer';
 import Hero from './components/Hero';
 import Navbar from './components/Navbar';
 import Projects from './components/Projects';
+import PortfolioAssistant from './components/PortfolioAssistant';
 import ScrollProgress from './components/ScrollProgress';
 import Skills from './components/Skills';
 import { navItems } from './data/portfolio';
@@ -34,6 +35,7 @@ export default function App() {
     </main>
     <Footer />
     <BackToTop />
+    <PortfolioAssistant />
     <CustomCursor />
   </>;
 }
